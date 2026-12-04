@@ -10,6 +10,11 @@ import (
 // animations to finish. A screenshot taken before that captures a half-faded
 // page, which is worse than no splash screen at all — it looks broken rather
 // than absent.
+//
+// It must also stay under three seconds. The home page's answer-box prompt
+// (engaging's src/components/molecules/Prompt/Prompt.css) shows its first
+// example question in full until then, and only starts typing after it.
+// Capturing any later freezes a half-typed question into every splash screen.
 const SettleDelay = 2 * time.Second
 
 // StartupImage is one captured splash screen.
