@@ -38,7 +38,7 @@ jobs:
       # is pinned rather than tracking latest, for the same reason the sibling
       # repos pin oxlint: a release that adds a check should fail on the PR
       # that bumps it, not on an unrelated one.
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: v2.13.1
 
